@@ -16,5 +16,3 @@ This project explores and analyzes a compressed subset of the **Sentiment140 Twi
 - **Unix Shell:** `gunzip`, `awk`, `cut`, `grep` (ERE), `tr`, `sort`, `uniq`, `wc`
 - **R:** Base R (`read.table`, `readLines`, `strptime`, `barplot`, `hist`)
 ```[cite: 6, 7, 8, 9, 10, 12, 13]
-
-建议在 GitHub 的 **Topics（标签）** 里顺手加上：`data-science`、`unix-shell`、`bash`、`r`、`sentiment-analysis`、`data-visualization`，方便别人检索到你的仓库。
