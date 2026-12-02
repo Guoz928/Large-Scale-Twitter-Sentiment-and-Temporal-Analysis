@@ -15,4 +15,6 @@ This project explores and analyzes a compressed subset of the **Sentiment140 Twi
 ## Tech Stack
 - **Unix Shell:** `gunzip`, `awk`, `cut`, `grep` (ERE), `tr`, `sort`, `uniq`, `wc`
 - **R:** Base R (`read.table`, `readLines`, `strptime`, `barplot`, `hist`)
-```[cite: 6, 7, 8, 9, 10, 12, 13]
+
+## Dataset Link
+Link: https://www.kaggle.com/datasets/zhihaoguo513/twitter-dataset
